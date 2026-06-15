@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Sidepanel History Explorer",
+  "version": "2.0",
+  "description": "A persistent sidebar to browse, open, and manage your browser history..",
+  "permissions": [
+    "history",
+    "tabs",
+    "storage",
+    "sidePanel"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Click to open History Explorer"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

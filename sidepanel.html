@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>History Explorer</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="header">
+    <h2>History</h2>
+    <div class="header-controls">
+      <button id="refreshBtn" title="Refresh History">↻</button>
+      <label class="theme-switch" title="Toggle Dark Mode">
+        <input type="checkbox" id="darkModeToggle" checked>
+        <span class="slider round"></span>
+      </label>
+    </div>
+  </div>
+  
+  <div class="search-container">
+    <input type="text" id="searchInput" placeholder="Search title or URL...">
+  </div>
+  
+  <div id="history-list" class="history-list">
+    </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
